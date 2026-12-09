@@ -1,204 +1,80 @@
-[Theme Development](#theme-development-shopify-theme-development--integrations) |
-[Custom App Development](#custom-app-development) |
-[Notes](#notes) |
-[About Me/Contact](#about-mecontact) |
-[SEO](#seo) |
-[Legal Terms & Conditions](#legal-terms--conditions)
+# Shopify Development | Jonah Madeya
 
-## Theme Development (Shopify Theme Development + Integrations)
+Custom Shopify storefronts, apps, and integrations built for speed, maintainability, and conversion.
 
-Specializing in Shopify 2.0 themes, I build manually coded, fast-loading, mobile-responsive, secure, and easy-to-manage Shopify stores.
+I develop Shopify Online Store 2.0 themes with Liquid, JavaScript, and reusable, merchant-editable sections. I also build custom apps and integrations for complex commerce workflows.
 
-### Pricing
+**[Request a quote](https://forms.gle/7YqFGDwwyc87izMC8)** · [Portfolio](https://linktr.ee/jonahlmadeya) · [Website](https://www.jonahlmadeya.com) · [LinkedIn](https://www.linkedin.com/in/jonahmadeya/)
 
-#### ✅ Tier 1: Basic Theme *(Starting at $6000, 4-6 weeks)*
-- Development Store Creation
-- Custom Template & Editable Sections
-- Basic Shopify & Domain Setup
-- Support & Bug Fixing (15 days post-delivery)
+## Theme development
 
-#### 🚀 Tier 2: Advanced Theme *(Starting at $9000, 4-10 weeks)*
-_All Tier 1 features plus:_
-- 1-2 Custom Functionalities
-- Metafield Creation & Integration
-- 2-3 Third Party Integrations (Klaviyo, Google Fonts, Animation Library, Mega Menu, Wishlist, Modals)
-- Multi-Language Support & Unlimited Product Tags
-- Support & Bug Fixing (30 days post-delivery)
+| Package | Starting price | Typical timeline | Scope |
+| --- | ---: | --- | --- |
+| **Essential** | **$6,000** | 4–6 weeks | Custom templates and editable sections, basic store/domain setup, 15 days of scoped bug fixes |
+| **Advanced** | **$9,000** | 4–10 weeks | Essential + 1–2 custom features, metafields, 2–3 agreed integrations, 30 days of scoped bug fixes |
+| **Premium** | **$11,000** | 6–12 weeks | Advanced + additional reusable sections, editable motion where appropriate, performance/accessibility optimization, agreed sales-channel setup |
+| **Premium + portal** | **$15,000** | 12+ weeks | Premium + scoped VIP/wholesale account experiences and customer-specific navigation |
+| **Fully custom** | **Custom quote** | By scope | Bespoke architecture, functionality, and integrations |
 
-#### 🌟 Tier 3: Premium Theme *(Starting at $11000, 6-12 weeks)*
-_All Tier 1 & 2 features plus:_
-- Choose custom sections from my library
-- Integrated Editable Animation Library
-- Lighthouse Scores Optimized to 85+ (SEO, Accessibility, Performance, Best Practices)
-- External Sales Channel Setup
+**Scope matters.** Prices are starting estimates for development from agreed designs, not fixed quotes. Custom UI/UX design, migrations, subscriptions, paid apps, and third-party fees are quoted separately. Portal features depend on Shopify plan capabilities and the approved implementation.
 
-#### 🔐 Tier 4: Premium Theme + Private User Portal *(Starting at $15000, 12+ weeks)*
-_All Tier 1-3 features plus:_
-- Private User Portal (VIP, Wholesale)
-- Custom Pages & Navigation per Account Type
-- Optional Store Migration (extra costs apply)
+### What's included
 
-#### 🥇 Tier 5: Fully Custom Theme ([Contact me for a custom quote after intake](https://forms.gle/7YqFGDwwyc87izMC8)) 🫡🫡🫡
-- Entirely tailored to your unique business requirements.
+Within the agreed scope, projects typically cover:
 
-> Pricing estimates subject to change based on requirements. Prices cover standard layout designs and do not include Shopify subscription fees or custom UI/UX design. For advanced UI/UX, I collaborate with Alexander (Fashion Ecommerce) and Diego (Advanced UI/UX). Let me know if you're interested.
+- Mobile-first, merchant-editable theme architecture
+- Analytics setup (such as GA4) and baseline technical SEO
+- Accessibility and cross-device/browser QA
+- Store settings, notifications, and launch preparation as specified
+- Handover plus the package's bug-fix window
 
-### Usage Resale and Redistribution  
-> Use of the theme is licensed and contingent upon full payment and adherence to the terms outlined below.
+Performance work is measured against an agreed baseline and representative templates. **No universal Lighthouse score, SEO ranking, or conversion uplift is guaranteed:** outcomes depend on content, apps, hosting conditions, and customer behavior.
 
-> The Client acknowledges that all rights, title, and interest in the Theme, including its code, design, and underlying intellectual property, remain the property of the Contractor unless explicitly transferred in writing.
-> The Client is granted a non-transferable, non-exclusive license to use the Theme solely for their own business operations. The Theme may not be resold, sublicensed, distributed, or otherwise monetized, in whole or in part, without prior written permission from the Contractor.
-> Any unauthorized resale or distribution will be considered a material breach of this agreement and subject to additional licensing fees, including but not limited to retroactive royalties equal to 75% of gross revenues derived from such use.
+### Expedited work
 
-### Timeline (standard/provided design)
+Rush scheduling is subject to capacity and scope. Surcharges apply to the **base development price**:
 
-- **Tier 1:** 4-6 weeks
-- **Tier 2:** 4-10 weeks
-- **Tier 3:** 6-12 weeks
-- **Tier 4:** 12+ weeks
-- **Tier 5:** Custom timeline (TBD)
+| Package | 3–5 days | 5–10 days | 10–14 days |
+| --- | ---: | ---: | ---: |
+| Essential | +75% | +50% | +35% |
+| Advanced | +80% | +55% | +40% |
+| Premium | +85% | +60% | +45% |
+| Premium + portal | +90% | +65% | +50% |
+| Fully custom | Quoted | Quoted | Quoted |
 
-> Expedited delivery available upon request:
+These windows are **not guaranteed availability**; feasibility is confirmed before a rush project is accepted. Normal schedules are estimates and depend on approvals, content delivery, and integrations.
 
-### Expedited Delivery Pricing  
+## Custom apps & integrations
 
-**Tier 1: Basic Theme (Starting at $6000)**  
-- **3–5 days:** +75%
-- **5–10 days:** +50%
-- **10–14 days:** +35%
+Scoped and quoted separately:
 
-**Tier 2: Advanced Theme (Starting at $9000)**  
-- **3–5 days:** +80%
-- **5–10 days:** +55%
-- **10–14 days:** +40%
+- **Bundles and promotions:** bundles, volume discounts, custom discount logic
+- **Operations:** inventory, orders, fulfillment, ERP/OMS and logistics integrations
+- **Customer experiences:** loyalty, referrals, account workflows, and gated content
+- **Analytics:** reporting dashboards, GA4/event tracking, and consent-aware integrations
+- **Checkout extensions:** supported checkout UI and Shopify Functions, **subject to plan and platform eligibility**
+- **Custom apps:** embedded/admin tools, API integrations, and hosted Node.js services
 
-**Tier 3: Premium Theme (Starting at $11000)**  
-- **3–5 days:** +85%
-- **5–10 days:** +60%
-- **10–14 days:** +45%
+Checkout changes are limited to Shopify-supported extension points. Customizing the information, shipping, and payment steps with checkout UI extensions requires **Shopify Plus**. See [Shopify's checkout documentation](https://shopify.dev/docs/apps/build/checkout/technologies).
 
-**Tier 4: Premium + Private Portal (Starting at $15000)**  
-- **3–5 days:** +90%
-- **5–10 days:** +65%
-- **10–14 days:** +50%
+### Process
 
-**Tier 5: Fully Custom Theme**  
-Expedited delivery and pricing customized after intake.  
+**Discovery → Scope & quote → Build → QA → Launch → Support**
 
-> **Note:** All timelines are approximate and may shift by ±3 days due to development cycles or client feedback loops.
+Projects start after scope, access requirements, milestones, and payment terms are agreed. New features and third-party changes are estimated separately.
 
-## Custom App Development
+## Support & contact
 
-As an experienced Shopify app developer, I create custom solutions to enhance your store’s functionality and sales potential.
+Post-launch bug fixes within the original scope are included for **15 days (Essential)** or **30 days (Advanced and higher)**. New features, content edits, and third-party issues are not included.
 
-### Services Offered
+**Post-development retainer rate listed in the existing offer: $250/hour.** Retainer scope and rates are confirmed in each signed proposal.
 
-- **Custom Checkout Solutions**
-  - Migration Checkout 2.0, Abandoned Cart Recovery, Multi-Currency & Language
+- **Inquiries:** [Project intake form](https://forms.gle/7YqFGDwwyc87izMC8)
+- **SEO referral:** [Jenn Ubaldo](https://jennubaldo.com)
+- **Advanced UI/UX design:** Collaborators available by separate arrangement
 
-- **Volume Discount & Bundle Builders**
-  - Dynamic Pricing, Bundled Products, Custom Discount Rules
+## Terms
 
-- **Inventory & Order Management**
-  - Real-time Inventory Tracking, Automated Reordering, Order Management Interface
+**[Read the full terms and conditions](TERMS.md)** before paying an invoice or accepting a proposal. Each project is governed by its signed scope, proposal, and applicable terms. The historical version reference and existing contractual language are preserved in that file for review.
 
-- **Customer Loyalty & Reward Programs**
-  - Loyalty Points, Referral & Affiliate Programs
-
-- **Analytics & Reporting Tools**
-  - Sales Reports, Customer Behavior Insights, Performance Metrics
-
-- **Custom Integrations**
-  - ERP, CRM, Payment Gateways, Shipping & Logistics
-
-### Development Process
-
-1. **Consultation:** Define requirements
-2. **Proposal & Quote:** Transparent pricing & timelines
-3. **Design & Development:** Regular progress updates
-4. **Testing:** Ensure quality and compatibility
-5. **Deployment:** Integration into your Shopify store
-6. **Support:** Training & ongoing maintenance
-
-### Pricing
-
-- Custom-priced based on complexity.
-- Transparent cost breakdown, no hidden fees.
-- Optional post-development support packages available.
-
-> Final pricing and timelines depend on project complexity. All quotes are fully itemized and agreed upon before work begins.
-
-### Why Choose My Services?
-
-- Proven Shopify Expertise
-- High Quality & Customer Satisfaction
-- Ongoing support and regular updates
-- Tailored solutions aligned with business goals
-
-## Notes
-
-Everything I build is custom-coded, following the latest standards and best practices. To ensure a smooth project, we’ll finalize scope, timeline, and deliverables before development begins.
-
-All projects include comprehensive store configuration:
-- Analytics & GA4 integration
-- SEO & Accessibility optimization
-- Store Policies (Shopify compliant)
-- Device & Browser Testing
-- Notification & Contact Channel Setup
-- Final Adjustments & Bug Fixes
-
-Components across tiers are flexible and customizable—feel free to mix and match as needed.
-
-> **Hourly Retainer:** Post-development support available at **$250/hr** via retainer.
-
-## About Me/Contact
-
-- **Website:** [Web Developer Jonah L Madeya](https://www.jonahlmadeya.com)
-- **Portfolio:** [Linktr.ee](https://linktr.ee/jonahlmadeya)
-- **LinkedIn:** [Jonah Madeya](https://www.linkedin.com/in/jonahmadeya/)
-- **Contact:** [Submit an Inquiry](https://forms.gle/7YqFGDwwyc87izMC8)
-
-## SEO
-
-Highly recommended: [Jenn Ubaldo](https://jennubaldo.com)  
-Jenn is an experienced SEO consultant and expert in GA4 analytics.
-
-## Legal Terms & Conditions
-
-*Version 2 — last updated 21 November 2026. Each project is governed by the version of these terms in effect when the Client made the first payment. [Previous version (v1)](https://web.archive.org/web/20261121120407/https://github.jonahmadeya.com/).*
-
-**Acceptance.** Client’s payment of any invoice, deposit, or first milestone constitutes acceptance of this Proposal and Agreement.
-
-**Attribution**. Unless otherwise agreed in writing, Developer may include a small, unobtrusive credit in the website footer (e.g., “Site by The Cool Agency” with a link). Client may request removal at any time for a removal fee determined at the time of the request, payable **prior** to removal. Removing, obscuring, or modifying the credit without written permission constitutes a material breach of this Agreement.
-
-**No Hidden Terms.** Client acknowledges the terms in this Proposal are reasonable, visible, and were available prior to payment, as linked on the Scope of Work sent.
-
-### Payment & Delivery Terms
-Work begins once the agreed deposit or full payment has been received. Delayed payments may result in paused development and rescheduled timelines.
-
-While I strive to meet all estimated delivery windows, timelines may shift due to feedback cycles, unexpected technical complexity, or third-party dependencies (e.g. app integrations, client responsiveness). I will communicate proactively if delays occur.
-
-### Project Pauses
-If the client is unresponsive for more than **10 business days** at any point during the project, the timeline will be considered **paused**. Resuming may require rebooking and may result in a new timeline and additional fees.
-
-### Final Payment & Handover
-Final handoff (deployment to live store, theme zip delivery, or access to private repos) will only occur once **all outstanding invoices are paid in full**. Until then, all deliverables remain in staging or developer-access state.
-
-### Refund Policy
-All payments are non-refundable unless otherwise agreed upon in writing. If a project is canceled **before** development begins, a **partial refund (up to 50%)** may be issued at my discretion. Once work has started, all payments are considered earned.
-
-### License Enforcement
-Use of the theme is licensed, not sold, until all invoices are paid in full.
-
-- **Breach.** If payment terms are breached, or licensing terms are violated, I may revoke access, disable updates, and/or restrict the licensed theme features described below.
-- **Notice.** Before restricting anything, I will send written notice (email is sufficient) stating the amount due or the breach, and give the Client **14 calendar days** to cure it. Nothing is restricted if the breach is cured within that period.
-- **What "restrict" means.** Licensed design features (for example custom sections, animations and other premium presentation elements) may revert to a basic presentation. Navigation, product pages, cart and Shopify checkout are **not** disabled. Restrictions are lifted promptly once the breach is cured.
-- **License check.** Themes may include a license check that contacts my license server with the store domain, a license identifier and feature names only. It does not collect customer or shopper personal data, and it does not alter or delete theme files.
-- Unauthorized use may result in retroactive licensing fees and/or legal action.
-
-### Support Boundaries
-All projects include a post-delivery support window (15–30 days depending on tier). Support includes bug fixes and guidance related to the original scope. It does **not** include new features, content changes, third-party issues, or general store management. Support beyond this window is billed at the hourly retainer rate.
-
-### Limitation of Liability
-I am not liable for any direct or indirect losses, damages, or revenue impacts resulting from project delays, technical bugs, app malfunctions, platform updates (e.g. Shopify changes), client-side modifications made after delivery, or restrictions applied in accordance with the License Enforcement section after notice.
-
+> **Important:** Nothing in this public overview replaces the terms agreed for an existing project.
